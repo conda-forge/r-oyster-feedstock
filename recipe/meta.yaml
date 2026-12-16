@@ -3,7 +3,7 @@
 
 package:
   name: r-oyster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 67424860a3e927d1fd276e8c0894844718f346d3c1ffae331837667333865c68
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
